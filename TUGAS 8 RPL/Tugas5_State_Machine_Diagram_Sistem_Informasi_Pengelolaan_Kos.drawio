@@ -1,0 +1,194 @@
+<?xml version="1.0" ?>
+<mxfile host="app.diagrams.net" agent="Claude" version="24.7.17" type="device">
+  <diagram id="state-machine-kos" name="State Machine Diagram">
+    <mxGraphModel dx="1280" dy="800" grid="1" gridSize="5" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="STATE MACHINE DIAGRAM" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontStyle=1;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="38" width="1100" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="subtitle" value="SISTEM INFORMASI PENGELOLAAN KOS" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=12;fontStyle=1;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="66" width="1100" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="frame" value="" style="rounded=1;arcSize=2;html=1;fillColor=none;strokeColor=#333333;strokeWidth=1;pointerEvents=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="100" width="1100" height="475" as="geometry"/>
+        </mxCell>
+        <mxCell id="frame_tab" value="Objek : Kamar Kos (Proses Sewa Kamar)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=1;fontSize=10;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="89" width="230" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="initial" value="" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="54" y="231" width="16" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_kosong" value="&lt;b style=&quot;font-size: 12px;&quot;&gt;Kosong&lt;/b&gt;&lt;div style=&quot;font-size: 7px;&quot;&gt;&lt;br&gt;&lt;/div&gt;Kamar belum dihuni,&lt;br&gt;dapat dipilih penghuni" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=10;fontColor=#1a1a1a;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="105" y="195" width="150" height="88" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_dipesan" value="&lt;b style=&quot;font-size: 12px;&quot;&gt;Dipesan Sementara&lt;/b&gt;&lt;div style=&quot;font-size: 7px;&quot;&gt;&lt;br&gt;&lt;/div&gt;Belum dibayar, menunggu&lt;br&gt;bukti pembayaran" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=10;fontColor=#1a1a1a;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="380" y="195" width="150" height="88" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_menunggu" value="&lt;b style=&quot;font-size: 12px;&quot;&gt;Menunggu Konfirmasi&lt;/b&gt;&lt;div style=&quot;font-size: 7px;&quot;&gt;&lt;br&gt;&lt;/div&gt;Bukti terkirim, menunggu&lt;br&gt;diperiksa pemilik" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;fontSize=10;fontColor=#1a1a1a;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="655" y="195" width="150" height="88" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_ditolak" value="&lt;b style=&quot;font-size: 12px;&quot;&gt;Pembayaran Ditolak&lt;/b&gt;&lt;div style=&quot;font-size: 7px;&quot;&gt;&lt;br&gt;&lt;/div&gt;Bukti tidak valid,&lt;br&gt;penghuni dinotifikasi" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.5;fontSize=10;fontColor=#1a1a1a;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="655" y="419" width="150" height="88" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_terisi" value="&lt;b style=&quot;font-size: 12px;&quot;&gt;Terisi (Lunas)&lt;/b&gt;&lt;div style=&quot;font-size: 7px;&quot;&gt;&lt;br&gt;&lt;/div&gt;Pembayaran lunas,&lt;br&gt;kamar dihuni penghuni" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=10;fontColor=#1a1a1a;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="930" y="195" width="150" height="88" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_init" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;endSize=6;strokeWidth=1;strokeColor=#000000;fontSize=10;fontColor=#000000;labelBackgroundColor=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="initial" target="st_kosong">
+          <mxGeometry x="0" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_pilih" value="Penghuni memilih kamar&lt;br&gt;[kamar masih tersedia]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;endSize=6;strokeWidth=1;strokeColor=#000000;fontSize=10;fontColor=#000000;labelBackgroundColor=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="st_kosong" target="st_dipesan">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="0" y="-21" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_timeout" value="Batas waktu terlewati&lt;br&gt;(pesanan dibatalkan)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;endSize=6;strokeWidth=1;strokeColor=#000000;fontSize=10;fontColor=#000000;labelBackgroundColor=none;exitX=0;exitY=0.76;exitDx=0;exitDy=0;entryX=1;entryY=0.76;entryDx=0;entryDy=0;" edge="1" parent="1" source="st_dipesan" target="st_kosong">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="0" y="21" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_gagal" value="Unggah gagal, unggah ulang" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;endSize=6;strokeWidth=1;strokeColor=#000000;fontSize=10;fontColor=#000000;labelBackgroundColor=none;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="st_dipesan" target="st_dipesan">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="417.5" y="170"/>
+              <mxPoint x="492.5" y="170"/>
+            </Array>
+            <mxPoint x="0" y="-14" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_unggah" value="Unggah bukti pembayaran&lt;br&gt;[file valid, tepat waktu]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;endSize=6;strokeWidth=1;strokeColor=#000000;fontSize=10;fontColor=#000000;labelBackgroundColor=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="st_dipesan" target="st_menunggu">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="0" y="-21" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_konfirmasi" value="Pemilik konfirmasi&lt;br&gt;[bukti valid, Lunas]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;endSize=6;strokeWidth=1;strokeColor=#000000;fontSize=10;fontColor=#000000;labelBackgroundColor=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="st_menunggu" target="st_terisi">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="0" y="-21" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_tolak" value="Pemilik menolak&lt;br&gt;[bukti tidak valid]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;endSize=6;strokeWidth=1;strokeColor=#000000;fontSize=10;fontColor=#000000;labelBackgroundColor=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="st_menunggu" target="st_ditolak">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="62" y="0" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_bayarulang" value="Penghuni bayar ulang&lt;br&gt;(notifikasi ke penghuni)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;endSize=6;strokeWidth=1;strokeColor=#000000;fontSize=10;fontColor=#000000;labelBackgroundColor=none;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="st_ditolak" target="st_dipesan">
+          <mxGeometry x="0.526" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="455" y="463"/>
+            </Array>
+            <mxPoint x="68" y="0" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_invoice" value="Cetak / kirim invoice PDF (WhatsApp)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;endSize=6;strokeWidth=1;strokeColor=#000000;fontSize=10;fontColor=#000000;labelBackgroundColor=none;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="st_terisi" target="st_terisi">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="967.5" y="170"/>
+              <mxPoint x="1042.5" y="170"/>
+            </Array>
+            <mxPoint x="0" y="-14" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ingat" value="H-3 jatuh tempo&lt;br&gt;kirim peringatan WA" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;endSize=6;strokeWidth=1;strokeColor=#000000;fontSize=10;fontColor=#000000;labelBackgroundColor=none;exitX=0.64;exitY=1;exitDx=0;exitDy=0;entryX=0.92;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="st_terisi" target="st_terisi">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1026" y="305"/>
+              <mxPoint x="1068" y="305"/>
+            </Array>
+            <mxPoint x="0" y="19" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_hapus" value="Pemilik hapus data penghuni [tidak ada tunggakan] / kamar dikosongkan&lt;br&gt;&lt;i&gt;[ada tunggakan: penghapusan ditolak, status tetap Terisi]&lt;/i&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;endSize=6;strokeWidth=1;strokeColor=#000000;fontSize=10;fontColor=#000000;labelBackgroundColor=none;exitX=0.2;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="st_terisi" target="st_kosong">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="548"/>
+              <mxPoint x="180" y="548"/>
+            </Array>
+            <mxPoint x="0" y="-22" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="leg1_box" value="" style="rounded=1;arcSize=4;html=1;fillColor=none;strokeColor=#333333;strokeWidth=1;pointerEvents=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="590" width="283" height="175" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg1_title" value="KETERANGAN SIMBOL" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="55" y="598" width="200" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg1_init" value="" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="78" y="636" width="14" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg1_init_t" value="Initial State" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=0;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="125" y="633" width="190" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg1_state" value="" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="65" y="660" width="40" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg1_state_t" value="State" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=0;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="125" y="661" width="190" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg1_arrow" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="65" y="698" as="sourcePoint"/>
+            <mxPoint x="105" y="698" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="leg1_arrow_t" value="Transition: Event [Kondisi] / Aksi" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=0;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="125" y="688" width="190" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg1_note" value="Siklus kamar berulang, sehingga tanpa Final State" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=9;fontStyle=2;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="55" y="735" width="260" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg2_box" value="" style="rounded=1;arcSize=4;html=1;fillColor=none;strokeColor=#333333;strokeWidth=1;pointerEvents=0;" vertex="1" parent="1">
+          <mxGeometry x="336" y="590" width="804" height="175" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg2_title" value="PENJELASAN STATE" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="351" y="598" width="200" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg2_sq_kosong" value="" style="rounded=0;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="351" y="630" width="14" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg2_name_kosong" value="Kosong" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="372" y="627" width="140" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg2_desc_kosong" value=": Kamar belum dihuni dan dapat dipilih penghuni" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=0;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="504" y="627" width="620" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg2_sq_dipesan" value="" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="351" y="652" width="14" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg2_name_dipesan" value="Dipesan Sementara" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="372" y="649" width="140" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg2_desc_dipesan" value=": Kamar sudah dipilih penghuni, menunggu bukti pembayaran diunggah" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=0;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="504" y="649" width="620" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg2_sq_menunggu" value="" style="rounded=0;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="351" y="674" width="14" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg2_name_menunggu" value="Menunggu Konfirmasi" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="372" y="671" width="140" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg2_desc_menunggu" value=": Bukti pembayaran terkirim dan menunggu diperiksa pemilik kos" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=0;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="504" y="671" width="620" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg2_sq_ditolak" value="" style="rounded=0;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="351" y="696" width="14" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg2_name_ditolak" value="Pembayaran Ditolak" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="372" y="693" width="140" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg2_desc_ditolak" value=": Bukti tidak valid, penghuni dinotifikasi untuk membayar ulang" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=0;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="504" y="693" width="620" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg2_sq_terisi" value="" style="rounded=0;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="351" y="718" width="14" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg2_name_terisi" value="Terisi (Lunas)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="372" y="715" width="140" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg2_desc_terisi" value=": Pembayaran dikonfirmasi Lunas, kamar dihuni; invoice dan peringatan WhatsApp dikirim dari state ini" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=0;fontColor=#000000;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="504" y="715" width="620" height="20" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
